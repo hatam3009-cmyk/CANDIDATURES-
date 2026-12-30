@@ -1,0 +1,15 @@
+{"version":1,"projects":{"candidatures":{"projectType":"application","root":"","sourceRoot":"src","architect":{
+"build":{"builder":"@angular-devkit/build-angular:application","options":{"outputPath":"dist","index":"src/index.html","browser":"src/main.ts","polyfills":["zone.js"],"tsConfig":"tsconfig.json"}},
+"serve": {
+  "builder": "@angular-devkit/build-angular:dev-server",
+  "options": {
+    "buildTarget": "candidatures:build"
+  }
+}
+}
+}
+},
+"cli": {
+"analytics": "b48c0476-78db-4d58-a42c-f1b483023ad6"
+}
+}
