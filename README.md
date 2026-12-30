@@ -1,4 +1,4 @@
-# Suivi de candidatures (en cours)
+# Suivi de candidatures 
 
 Java 21, Spring Boot, Angular 18, PostgreSQL 16.
 
@@ -41,6 +41,3 @@ cd backend
 mvn test
 ```
 
-## À faire
-
-Authentification, rappels par e-mail, modification et suppression des candidatures.
