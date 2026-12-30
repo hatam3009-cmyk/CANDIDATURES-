@@ -1,0 +1,7 @@
+app\Api$NewApplication.class
+app\JobApplication.class
+app\Applications.class
+app\Reminders.class
+app\JobApplication$Status.class
+app\Application.class
+app\Api.class
